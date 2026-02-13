@@ -1,0 +1,25 @@
+.DS_Store
+out
+node_modules
+dist
+build
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+logs
+tests/**/coverage
+tests/e2e/reports
+package-lock.json
+yarn.lock
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.local
+/**/.gitignore
+# 忽略所有名为 .gitignore，但在项目根目录下的 .gitignore 目录不被忽略
+.gitignore
+!/.gitignore

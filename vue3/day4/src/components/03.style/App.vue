@@ -1,0 +1,27 @@
+<template>
+  <div>
+    <h1>这是 App.vue 组件</h1>
+    <p>App 中的 p 标签</p>
+    <p>App 中的 p 标签</p>
+    <hr />
+    <my-list></my-list>
+  </div>
+</template>
+
+<script setup>
+import MyList from './List.vue'
+</script>
+
+<style lang="less" scoped>
+p {
+  color: purple;
+}
+
+// /deep/ .title {
+//   color: blue;
+// }
+
+:deep(.title) {
+  color: blue;
+}
+</style>

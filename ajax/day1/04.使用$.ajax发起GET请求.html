@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <script src="./lib/jquery.js"></script>
+</head>
+
+<body>
+    <button id="btnGET">发起GET请求</button>
+
+    <script>
+        $(function() {
+            //参数拼接在url
+            $('#btnGET').on('click', function() {
+                $.ajax({
+                    type: 'GET',
+                    url: 'http://localhost:8080/api/getbooks',
+                    data: {
+                        id: 1
+                    },
+                    //要求后台响应格式为application/json
+                    dataType:"application/json",
+                    success: function(res) {
+                        console.log(res)
+                    }
+                })
+            })
+        })
+    </script>
+</body>
+
+</html>
